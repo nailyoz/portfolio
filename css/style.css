@@ -195,7 +195,18 @@ section { padding: 88px 0; }
 .js .section-name.in::before { width: 40px; }
 
 @media (prefers-reduced-motion: reduce) {
+  .toast { transition: none; }
   .marquee-track { animation: none; }
   .reveal.in { animation: none; }
   .card, .chip, .lang-list li { transition: none; }
 }
+
+/* Dica e aviso de e-mail copiado */
+.contact .hint { margin: 14px 0 0; font-size: 13px; line-height: 20px; }
+.toast {
+  position: fixed; left: 50%; bottom: 28px; z-index: 30; transform: translate(-50%, 16px);
+  background: var(--carvao); color: var(--branco); border: 1px solid var(--lima);
+  padding: 12px 22px; border-radius: 999px; font-weight: 500; font-size: 15px;
+  opacity: 0; pointer-events: none; transition: opacity .25s ease, transform .25s ease;
+}
+.toast.show { opacity: 1; transform: translate(-50%, 0); }

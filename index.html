@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <script>if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("js");</script>
-  <link rel="stylesheet" href="css/style.css?v=2">
+  <link rel="stylesheet" href="css/style.css?v=3">
 </head>
 <body>
   <header class="site-header">
@@ -174,7 +174,8 @@
         <h2 class="titulo section-name" data-i18n="ct.k">Contato</h2>
         <p class="subtitulo section-sub" data-i18n="ct.t">Vamos conversar.</p>
         <p data-i18n="ct.p">Tem um projeto, uma vaga ou uma ideia? Me escreva.</p>
-        <a class="btn btn-carvao" href="mailto:nailyolivera@gmail.com">nailyolivera@gmail.com</a>      </div>
+        <a class="btn btn-carvao" id="copy-email" href="mailto:nailyolivera@gmail.com" data-email="nailyolivera@gmail.com">nailyolivera@gmail.com</a>
+        <p class="hint" data-i18n="ct.hint">Clique para copiar o e-mail.</p>      </div>
     </section>
   </main>
 
@@ -185,7 +186,9 @@
     </div>
   </footer>
 
-  <script src="js/main.js?v=2"></script>
-  <script src="js/logo-eye.js?v=2"></script>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js?v=3"></script>
+  <script src="js/logo-eye.js?v=3"></script>
 </body>
 </html>

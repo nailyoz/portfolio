@@ -31,7 +31,8 @@
     "sk.tools": "Tools and practices", "sk.friction": "Error and friction analysis", "sk.alerts": "Alerts and monitoring", "sk.mobile": "Mobile analytics", "sk.behavior": "User behavior analysis", "sk.reports": "Reports and data analysis", "sk.agile": "Agile methods", "sk.pm": "Project management",
     "sk.design": "Design tools", "sk.team": "Teamwork",
     "sk.team.d": "Collaboration with multidisciplinary teams: design, back-end, QA and marketing.",
-    "ct.k": "Contact", "ct.t": "Let's talk.", "ct.p": "Have a project, a job or an idea? Write to me."
+    "ct.k": "Contact", "ct.t": "Let's talk.", "ct.p": "Have a project, a job or an idea? Write to me.",
+    "ct.hint": "Click to copy the email."
   };
 
   var nodes = document.querySelectorAll("[data-i18n]");
@@ -96,6 +97,35 @@
   } else {
     targets.forEach(function (el) { el.classList.add("in"); });
   }
+
+  // Copiar e-mail ao clicar
+  var mail = document.getElementById("copy-email");
+  var toast = document.getElementById("toast");
+  var toastTimer;
+  function showToast(text) {
+    toast.textContent = text;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove("show"); }, 2400);
+  }
+  function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(text);
+    return new Promise(function (resolve, reject) {
+      var ta = document.createElement("textarea");
+      ta.value = text; ta.setAttribute("readonly", ""); ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      var ok = false;
+      try { ok = document.execCommand("copy"); } catch (e) {}
+      document.body.removeChild(ta);
+      ok ? resolve() : reject();
+    });
+  }
+  mail.addEventListener("click", function (e) {
+    e.preventDefault();
+    copyText(mail.dataset.email).then(function () {
+      showToast(document.documentElement.lang === "en" ? "Email copied!" : "E-mail copiado!");
+    }, function () { window.location.href = mail.href; });
+  });
 
   document.getElementById("year").textContent = new Date().getFullYear();
 })();

@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="assets/logo/naily-logo-carvao.svg" alt="Naily" width="160">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo/naily-logo-branco.svg">
+    <img src="assets/logo/naily-logo-carvao.svg" alt="Naily" width="160">
+  </picture>
 </p>
 
 <h3 align="center">From Design to Code.</h3>

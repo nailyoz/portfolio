@@ -5,8 +5,6 @@
   </picture>
 </p>
 
-<h3 align="center">From Design to Code.</h3>
-
 <p align="center">
   Portfólio de <strong>Naily de Oliveira Santos</strong>, desenvolvedora front-end e mobile.<br>
   Design, UX e engenharia de software em um só lugar.
@@ -23,12 +21,6 @@
 Desenvolvo aplicações web e mobile desde 2021, junto a times de design, desenvolvimento e negócio. Formada em Design Digital e pós-graduanda em Engenharia de Software, participo do produto inteiro: arquitetura, design e código.
 
 Este site reúne minha experiência, formação, competências e projetos.
-
-## Destaques do site
-
-- **Identidade própria:** paleta Carvão e Lima, tipografia Poppins e logotipo próprios.
-- **Bilíngue:** português e inglês, com alternador na página.
-- **Responsivo e acessível:** layout para celular, tablet e desktop.
 
 ## Contato
 

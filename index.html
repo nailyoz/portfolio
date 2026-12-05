@@ -4,20 +4,21 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Naily de Oliveira Santos | From Design to Code.</title>
-  <meta name="description" content="Portfólio de Naily de Oliveira Santos, desenvolvedora front-end e mobile. Design, UX e engenharia de software.">
+  <meta name="description" content="Portfólio de Naily de Oliveira Santos. Desenvolvimento web e mobile, design, UX e engenharia de software.">
   <meta property="og:title" content="Naily | From Design to Code.">
-  <meta property="og:description" content="Desenvolvedora front-end e mobile. Design, UX e engenharia de software.">
+  <meta property="og:description" content="Desenvolvimento web e mobile. Design, UX e engenharia de software.">
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#2B2B2B">
   <link rel="icon" type="image/svg+xml" href="assets/icons/naily-favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <script>if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("js");</script>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header class="site-header">
     <div class="container nav">
-      <a class="logo" href="#topo" aria-label="Naily, início"><img src="assets/logo/naily-logo-branco.svg" alt="Naily"></a>
+      <a class="logo" href="#topo" aria-label="Naily, início"><img src="assets/icons/naily-simbolo-escuro.svg" alt="Naily" width="44" height="44"></a>
       <ul id="menu">
         <li><a href="#sobre" data-i18n="nav.about">Sobre</a></li>
         <li><a href="#experiencia" data-i18n="nav.exp">Experiência</a></li>
@@ -26,22 +27,30 @@
         <li><a href="#competencias" data-i18n="nav.skills">Competências</a></li>
       </ul>
       <div class="nav-actions">
-        <button class="lang" id="lang" type="button" aria-label="Mudar idioma / Change language">EN</button>
+        <div class="lang-menu">
+          <button class="lang" id="lang" type="button" aria-label="Idioma / Language" aria-haspopup="true" aria-expanded="false" aria-controls="lang-list">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3z"/></svg>
+          </button>
+          <ul class="lang-list-menu" id="lang-list" hidden>
+            <li><button type="button" data-lang="pt" lang="pt-BR">Português</button></li>
+            <li><button type="button" data-lang="en" lang="en">English</button></li>
+          </ul>
+        </div>
         <a class="btn btn-lima" href="#contato" data-i18n="nav.contact">Contato</a>
         <button class="menu-btn" id="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">
           <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         </button>
       </div>
     </div>
+    <div class="progress" id="progress" aria-hidden="true"></div>
   </header>
 
   <main id="topo">
     <section class="hero dark">
-      <img class="hero-mark" src="assets/icons/naily-simbolo-escuro.svg" alt="" aria-hidden="true">
       <div class="container">
-        <img class="logo-hero" src="assets/logo/naily-logo-branco.svg" alt="Naily">
-        <h1 class="display">From Design to Code.</h1>
-        <p class="lead subtitulo" data-i18n="hero.lead">Desenvolvedora front-end e mobile. Eu desenho e construo o produto, da arquitetura à interface.</p>
+        <div id="logo-eye" class="logo-eye"></div>
+        <h1 class="sr-only">Naily de Oliveira Santos</h1>
+        <p class="lead subtitulo" data-i18n="hero.lead">Desenvolvimento web e mobile. Eu desenho e construo o produto, da arquitetura à interface.</p>
         <div class="cta">
           <a class="btn btn-lima" href="#projetos" data-i18n="hero.cta1">Ver projetos</a>
           <a class="btn btn-outline" href="#contato" data-i18n="hero.cta2">Falar comigo</a>
@@ -49,29 +58,34 @@
       </div>
     </section>
 
+    <div class="marquee" aria-hidden="true"><div class="marquee-track"><div class="marquee-group"><span>Design</span><i class="dot"></i><span>UX</span><i class="dot"></i><span>UI</span><i class="dot"></i><span>Web</span><i class="dot"></i><span>Mobile</span><i class="dot"></i><span>IoT</span><i class="dot"></i></div><div class="marquee-group"><span>Design</span><i class="dot"></i><span>UX</span><i class="dot"></i><span>UI</span><i class="dot"></i><span>Web</span><i class="dot"></i><span>Mobile</span><i class="dot"></i><span>IoT</span><i class="dot"></i></div></div></div>
+
     <section id="sobre" class="about">
       <div class="container grid-2">
         <div>
-          <p class="legenda" data-i18n="about.k">Sobre</p>
-          <h2 class="titulo" data-i18n="about.t">Design e código no mesmo time.</h2>
+          <h2 class="titulo section-name" data-i18n="about.k">Sobre</h2>
+          <p class="subtitulo section-sub" data-i18n="about.t">Design e código no mesmo time.</p>
         </div>
         <div>
           <p data-i18n="about.p1">Desenvolvo aplicações web e mobile desde 2021, junto a times de desenvolvimento, design e negócio.</p>
-          <p data-i18n="about.p2">Sou formada em Design Digital e pós-graduanda em Engenharia de Software. Por isso participo da definição do produto e do sistema inteiro: arquitetura, design e código.</p>
+          <p data-i18n="about.p2">Com formação em Design Digital e pós-graduação em andamento em Engenharia de Software, atuo da definição das telas até a interface em código, em diálogo com todos os times envolvidos.</p>
         </div>
       </div>
     </section>
 
     <section id="experiencia" class="alt">
       <div class="container">
-        <p class="legenda" data-i18n="exp.k">Experiência</p>
-        <h2 class="titulo" data-i18n="exp.t">Onde atuei.</h2>
+        <h2 class="titulo section-name" data-i18n="exp.k">Experiência</h2>
+        <p class="subtitulo section-sub" data-i18n="exp.t">Onde atuei.</p>
         <div class="stack">
           <article class="card">
             <h3 class="subtitulo">Núcleo de Estudos e Pesquisas do Norte e Nordeste</h3>
-            <p class="meta"><span data-i18n="exp.nepen.role">Desenvolvedora de Software</span> · 2024 – <span data-i18n="exp.now">Atual</span></p>
+            <p class="meta"><span data-i18n="exp.nepen.role">Desenvolvimento de Software</span> · 2024 – <span data-i18n="exp.now">Atual</span></p>
             <ul>
               <li data-i18n="exp.nepen.1">Desenvolvo sistemas web para projetos de energia e IoT, principalmente com dispositivos LoRaWAN, e participo da gestão desses sistemas.</li>
+              <li data-i18n="exp.nepen.3">Faço o levantamento de requisitos dos sistemas e desenvolvo soluções completas.</li>
+              <li data-i18n="exp.nepen.5">Recentemente, comecei a atuar com desenvolvimento back-end e manipulação de dados.</li>
+              <li data-i18n="exp.nepen.4">Trabalho com sistemas de monitoramento, dashboards e visualização de dados dos dispositivos.</li>
               <li data-i18n="exp.nepen.2">Desenho as telas e a estrutura dos sistemas, da arquitetura de informação à interface (UI).</li>
             </ul>
           </article>
@@ -79,9 +93,10 @@
             <h3 class="subtitulo">Digital Monk</h3>
             <p class="meta"><span data-i18n="exp.dm.role">Analista de Desenvolvimento de Software</span> · 2021 – 2023</p>
             <ul>
-              <li data-i18n="exp.dm.1">Identifiquei erros e dificuldades de uso em sistemas de clientes de bancos, telecomunicações e varejo, no Brasil e no exterior.</li>
-              <li data-i18n="exp.dm.2">Apoiei os times de design e desenvolvimento na correção dessas falhas, com ganho de cerca de 70% na conversão.</li>
-              <li data-i18n="exp.dm.3">Usei o GlassBox para analisar o comportamento dos usuários e embasar as melhorias.</li>
+              <li data-i18n="exp.dm.1">Mantive contato direto com clientes de bancos, telecomunicações e varejo, no Brasil e no exterior, para entender suas principais preocupações.</li>
+              <li data-i18n="exp.dm.2">Usei o GlassBox (session replay, análise de erros e fricção, funis, mapas de interação, alertas e analytics mobile) para coletar dados do comportamento dos usuários e identificar erros, dificuldades de uso e problemas que passavam despercebidos.</li>
+              <li data-i18n="exp.dm.3">Sintetizei e interpretei os dados em relatórios e criei guias de correção para orientar os times de design e desenvolvimento.</li>
+              <li data-i18n="exp.dm.4">Apoiei as correções, com ganho de cerca de 70% na conversão.</li>
             </ul>
           </article>
         </div>
@@ -90,8 +105,8 @@
 
     <section id="projetos">
       <div class="container">
-        <p class="legenda" data-i18n="proj.k">Projetos</p>
-        <h2 class="titulo" data-i18n="proj.t">Trabalhos selecionados.</h2>
+        <h2 class="titulo section-name" data-i18n="proj.k">Projetos</h2>
+        <p class="subtitulo section-sub" data-i18n="proj.t">Trabalhos selecionados.</p>
         <!-- Para publicar um projeto: troque a classe "project" por "project" + link, remova a tag "Em breve" e preencha título e descrição. -->
         <div class="projects">
           <article class="card project"><span class="tag" data-i18n="proj.soon">Em breve</span><div><h3 class="subtitulo" data-i18n="proj.name">Projeto</h3><p class="muted" data-i18n="proj.desc">Descrição curta, tecnologias e resultado.</p></div></article>
@@ -104,8 +119,8 @@
     <section id="formacao" class="alt">
       <div class="container grid-2">
         <div>
-          <p class="legenda" data-i18n="edu.k">Formação</p>
-          <h2 class="titulo" data-i18n="edu.t">Estudos.</h2>
+          <h2 class="titulo section-name" data-i18n="edu.k">Formação</h2>
+          <p class="subtitulo section-sub" data-i18n="edu.t">Estudos.</p>
           <div class="stack">
             <article class="card">
               <h3 class="subtitulo" data-i18n="edu.pg">Pós-graduação em Engenharia de Software</h3>
@@ -120,12 +135,12 @@
           </div>
         </div>
         <div>
-          <p class="legenda" data-i18n="lang.k">Idiomas</p>
-          <h2 class="titulo" data-i18n="lang.t">Idiomas.</h2>
+          <h2 class="titulo section-name" data-i18n="lang.k">Idiomas</h2>
+          <p class="subtitulo section-sub" data-i18n="lang.t">Comunicação em três línguas.</p>
           <ul class="lang-list">
-            <li><span data-i18n="lang.pt">Português</span><span class="muted" data-i18n="lang.native">nativo</span></li>
-            <li><span data-i18n="lang.en">Inglês</span><span class="muted" data-i18n="lang.adv">avançado</span></li>
-            <li><span data-i18n="lang.es">Espanhol</span><span class="muted" data-i18n="lang.basic">básico</span></li>
+            <li><span data-i18n="lang.pt">Português</span><span class="muted" data-i18n="lang.native">nível nativo</span></li>
+            <li><span data-i18n="lang.en">Inglês</span><span class="muted" data-i18n="lang.adv">nível avançado</span></li>
+            <li><span data-i18n="lang.es">Espanhol</span><span class="muted" data-i18n="lang.basic">nível básico</span></li>
           </ul>
         </div>
       </div>
@@ -133,8 +148,8 @@
 
     <section id="competencias">
       <div class="container">
-        <p class="legenda" data-i18n="sk.k">Competências</p>
-        <h2 class="titulo" data-i18n="sk.t">Competências técnicas.</h2>
+        <h2 class="titulo section-name" data-i18n="sk.k">Competências</h2>
+        <p class="subtitulo section-sub" data-i18n="sk.t">O que uso para construir.</p>
         <div class="skills-group">
           <p class="legenda" data-i18n="sk.langs">Linguagens</p>
           <div class="chips"><span class="chip">JavaScript</span><span class="chip">TypeScript</span><span class="chip">HTML/CSS</span><span class="chip">Python</span><span class="chip">Java</span></div>
@@ -145,7 +160,7 @@
         </div>
         <div class="skills-group">
           <p class="legenda" data-i18n="sk.tools">Ferramentas e práticas</p>
-          <div class="chips"><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">GitLab</span><span class="chip" data-i18n="sk.agile">Metodologias ágeis</span><span class="chip" data-i18n="sk.pm">Gerência de projetos</span><span class="chip" data-i18n="sk.design">Ferramentas de design</span></div>
+          <div class="chips"><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">GitLab</span><span class="chip" data-i18n="sk.friction">Análise de erros e fricção</span><span class="chip" data-i18n="sk.alerts">Alertas e monitoramento</span><span class="chip" data-i18n="sk.mobile">Analytics mobile</span><span class="chip" data-i18n="sk.behavior">Análise de comportamento de usuários</span><span class="chip" data-i18n="sk.reports">Relatórios e análise de dados</span><span class="chip" data-i18n="sk.agile">Metodologias ágeis</span><span class="chip" data-i18n="sk.pm">Gerência de projetos</span><span class="chip" data-i18n="sk.design">Ferramentas de design</span></div>
         </div>
         <div class="skills-group">
           <p class="legenda" data-i18n="sk.team">Trabalho em equipe</p>
@@ -156,8 +171,8 @@
 
     <section id="contato" class="contact">
       <div class="container">
-        <p class="legenda" data-i18n="ct.k">Contato</p>
-        <h2 class="titulo" data-i18n="ct.t">Vamos conversar.</h2>
+        <h2 class="titulo section-name" data-i18n="ct.k">Contato</h2>
+        <p class="subtitulo section-sub" data-i18n="ct.t">Vamos conversar.</p>
         <p data-i18n="ct.p">Tem um projeto, uma vaga ou uma ideia? Me escreva.</p>
         <a class="btn btn-carvao" href="mailto:nailyolivera@gmail.com">nailyolivera@gmail.com</a>      </div>
     </section>
@@ -171,5 +186,6 @@
   </footer>
 
   <script src="js/main.js"></script>
+  <script src="js/logo-eye.js"></script>
 </body>
 </html>

@@ -8,28 +8,31 @@
   --fundo: #F4F4F4;
   --grafite: #5E5E5E;
   --max: 1080px;
+  --superficie: #333333;
+  --profundo: #242424;
+  --linha: #454545;
+  --suave: #B8B8B8;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 80px; }
 body {
-  margin: 0; background: var(--fundo); color: var(--carvao);
+  margin: 0; background: var(--carvao); color: var(--branco);
   font: 400 16px/26px "Poppins", system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
 }
 img { max-width: 100%; display: block; }
 a { color: inherit; }
-:focus-visible { outline: 3px solid var(--carvao); outline-offset: 3px; }
-.dark :focus-visible, .site-footer :focus-visible { outline-color: var(--lima); }
+:focus-visible { outline: 3px solid var(--lima); outline-offset: 3px; }
+.contact :focus-visible { outline-color: var(--carvao); }
 .container { width: min(var(--max), 100% - 48px); margin-inline: auto; }
 
 /* Tipografia */
 .display { font-size: 56px; line-height: 62px; font-weight: 600; margin: 0; }
 .titulo { font-size: 32px; line-height: 40px; font-weight: 600; margin: 0 0 32px; }
 .subtitulo { font-size: 20px; line-height: 28px; font-weight: 500; margin: 0; }
-.legenda { font-size: 12px; line-height: 16px; font-weight: 500; text-transform: uppercase; letter-spacing: .08em; color: var(--grafite); margin: 0 0 12px; }
-.dark .legenda { color: var(--nevoa); }
-.muted { color: var(--grafite); }
+.legenda { font-size: 12px; line-height: 16px; font-weight: 500; text-transform: uppercase; letter-spacing: .08em; color: var(--suave); margin: 0 0 12px; }
+.muted { color: var(--suave); }
 
 /* Botões */
 .btn {
@@ -45,7 +48,7 @@ a { color: inherit; }
 .btn-carvao { background: var(--carvao); color: var(--branco); }
 
 /* Header */
-.site-header { position: sticky; top: 0; z-index: 10; background: rgba(244,244,244,.96); border-bottom: 1px solid var(--nevoa); }
+.site-header { position: sticky; top: 0; z-index: 10; background: rgba(43,43,43,.96); border-bottom: 1px solid var(--linha); }
 .nav { display: flex; align-items: center; justify-content: space-between; height: 68px; gap: 16px; }
 .nav .logo img { width: 112px; height: auto; }
 .nav ul { display: flex; gap: 28px; list-style: none; margin: 0; padding: 0; }
@@ -53,11 +56,11 @@ a { color: inherit; }
 .nav ul a:hover { text-decoration: underline; text-decoration-color: var(--lima); text-decoration-thickness: 3px; text-underline-offset: 6px; }
 .nav-actions { display: flex; align-items: center; gap: 12px; }
 .lang {
-  font: 500 13px/1 "Poppins", sans-serif; border: 1px solid var(--carvao); background: transparent;
-  color: var(--carvao); border-radius: 999px; padding: 9px 14px; cursor: pointer;
+  font: 500 13px/1 "Poppins", sans-serif; border: 1px solid var(--nevoa); background: transparent;
+  color: var(--branco); border-radius: 999px; padding: 9px 14px; cursor: pointer;
 }
-.lang:hover { background: var(--carvao); color: var(--branco); }
-.menu-btn { display: none; background: none; border: 0; padding: 8px; cursor: pointer; color: var(--carvao); }
+.lang:hover { background: var(--lima); border-color: var(--lima); color: var(--carvao); }
+.menu-btn { display: none; background: none; border: 0; padding: 8px; cursor: pointer; color: var(--branco); }
 
 /* Hero */
 .dark { background: var(--carvao); color: var(--branco); }
@@ -71,14 +74,14 @@ a { color: inherit; }
 
 /* Seções */
 section { padding: 88px 0; }
-.alt { background: var(--branco); }
+.alt { background: var(--profundo); }
 .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
 .about p { margin: 0 0 16px; max-width: 640px; }
 
-.card { background: var(--branco); border: 1px solid var(--nevoa); border-radius: 20px; padding: 28px; }
-.alt .card { background: var(--fundo); }
+.card { background: var(--superficie); border: 1px solid var(--linha); border-radius: 20px; padding: 28px; }
+.alt .card { background: var(--superficie); }
 .card h3 { margin: 0 0 4px; }
-.card .meta { color: var(--grafite); font-size: 14px; margin: 0 0 16px; }
+.card .meta { color: var(--suave); font-size: 14px; margin: 0 0 16px; }
 .card ul { margin: 0; padding-left: 20px; }
 .card li { margin-bottom: 8px; }
 .stack { display: grid; gap: 20px; }
@@ -88,12 +91,12 @@ section { padding: 88px 0; }
 .tag { display: inline-block; align-self: flex-start; background: var(--lima); color: var(--carvao); font-size: 12px; font-weight: 500; text-transform: uppercase; letter-spacing: .08em; padding: 4px 12px; border-radius: 999px; }
 
 .chips { display: flex; flex-wrap: wrap; gap: 10px; }
-.chip { background: var(--branco); border: 1px solid var(--nevoa); border-radius: 999px; padding: 6px 16px; font-size: 14px; font-weight: 500; }
+.chip { background: var(--superficie); border: 1px solid var(--linha); border-radius: 999px; padding: 6px 16px; font-size: 14px; font-weight: 500; }
 .skills-group { margin-bottom: 28px; }
 .skills-group .legenda { margin-bottom: 12px; }
 
 .lang-list { list-style: none; padding: 0; margin: 0; }
-.lang-list li { display: flex; justify-content: space-between; border-bottom: 1px solid var(--nevoa); padding: 10px 0; }
+.lang-list li { display: flex; justify-content: space-between; border-bottom: 1px solid var(--linha); padding: 10px 0; }
 
 /* Contato */
 .contact { background: var(--lima); color: var(--carvao); text-align: left; }
@@ -101,7 +104,7 @@ section { padding: 88px 0; }
 .contact p { max-width: 520px; margin: 0 0 28px; }
 
 /* Rodapé */
-.site-footer { background: var(--carvao); color: var(--nevoa); padding: 40px 0; }
+.site-footer { background: var(--profundo); color: var(--suave); padding: 40px 0; }
 .site-footer .row { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
 .site-footer img { width: 112px; }
 .site-footer small { font-size: 13px; }
@@ -115,7 +118,7 @@ section { padding: 88px 0; }
   .menu-btn { display: inline-flex; }
   .nav ul {
     display: none; position: absolute; top: 68px; left: 0; right: 0; flex-direction: column; gap: 0;
-    background: var(--fundo); border-bottom: 1px solid var(--nevoa); padding: 8px 24px 16px;
+    background: var(--carvao); border-bottom: 1px solid var(--linha); padding: 8px 24px 16px;
   }
   .nav ul.open { display: flex; }
   .nav ul a { display: block; padding: 12px 0; }

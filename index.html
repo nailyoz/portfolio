@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Naily de Oliveira Santos | From Design to Code.</title>
+  <meta name="description" content="Portfólio de Naily de Oliveira Santos, desenvolvedora front-end e mobile. Design, UX e engenharia de software.">
+  <meta property="og:title" content="Naily | From Design to Code.">
+  <meta property="og:description" content="Desenvolvedora front-end e mobile. Design, UX e engenharia de software.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#2B2B2B">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/naily-favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="#topo" aria-label="Naily, início"><img src="assets/logo/naily-logo-carvao.svg" alt="Naily"></a>
+      <ul id="menu">
+        <li><a href="#sobre" data-i18n="nav.about">Sobre</a></li>
+        <li><a href="#experiencia" data-i18n="nav.exp">Experiência</a></li>
+        <li><a href="#projetos" data-i18n="nav.projects">Projetos</a></li>
+        <li><a href="#formacao" data-i18n="nav.edu">Formação</a></li>
+        <li><a href="#competencias" data-i18n="nav.skills">Competências</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="lang" id="lang" type="button" aria-label="Mudar idioma / Change language">EN</button>
+        <a class="btn btn-lima" href="#contato" data-i18n="nav.contact">Contato</a>
+        <button class="menu-btn" id="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="topo">
+    <section class="hero dark">
+      <img class="hero-mark" src="assets/icons/naily-simbolo-escuro.svg" alt="" aria-hidden="true">
+      <div class="container">
+        <img class="logo-hero" src="assets/logo/naily-logo-branco.svg" alt="Naily">
+        <h1 class="display">From Design to Code.</h1>
+        <p class="lead subtitulo" data-i18n="hero.lead">Desenvolvedora front-end e mobile. Eu desenho e construo o produto, da arquitetura à interface.</p>
+        <div class="cta">
+          <a class="btn btn-lima" href="#projetos" data-i18n="hero.cta1">Ver projetos</a>
+          <a class="btn btn-outline" href="#contato" data-i18n="hero.cta2">Falar comigo</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="about">
+      <div class="container grid-2">
+        <div>
+          <p class="legenda" data-i18n="about.k">Sobre</p>
+          <h2 class="titulo" data-i18n="about.t">Design e código no mesmo time.</h2>
+        </div>
+        <div>
+          <p data-i18n="about.p1">Desenvolvo aplicações web e mobile desde 2021, junto a times de desenvolvimento, design e negócio.</p>
+          <p data-i18n="about.p2">Sou formada em Design Digital e pós-graduanda em Engenharia de Software. Por isso participo da definição do produto e do sistema inteiro: arquitetura, design e código.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experiencia" class="alt">
+      <div class="container">
+        <p class="legenda" data-i18n="exp.k">Experiência</p>
+        <h2 class="titulo" data-i18n="exp.t">Onde atuei.</h2>
+        <div class="stack">
+          <article class="card">
+            <h3 class="subtitulo">Núcleo de Estudos e Pesquisas do Norte e Nordeste</h3>
+            <p class="meta"><span data-i18n="exp.nepen.role">Desenvolvedora de Software</span> · 2024 – <span data-i18n="exp.now">Atual</span></p>
+            <ul>
+              <li data-i18n="exp.nepen.1">Desenvolvo sistemas web para projetos de energia e IoT, principalmente com dispositivos LoRaWAN, e participo da gestão desses sistemas.</li>
+              <li data-i18n="exp.nepen.2">Desenho as telas e a estrutura dos sistemas, da arquitetura de informação à interface (UI).</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3 class="subtitulo">Digital Monk</h3>
+            <p class="meta"><span data-i18n="exp.dm.role">Analista de Desenvolvimento de Software</span> · 2021 – 2023</p>
+            <ul>
+              <li data-i18n="exp.dm.1">Identifiquei erros e dificuldades de uso em sistemas de clientes de bancos, telecomunicações e varejo, no Brasil e no exterior.</li>
+              <li data-i18n="exp.dm.2">Apoiei os times de design e desenvolvimento na correção dessas falhas, com ganho de cerca de 70% na conversão.</li>
+              <li data-i18n="exp.dm.3">Usei o GlassBox para analisar o comportamento dos usuários e embasar as melhorias.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projetos">
+      <div class="container">
+        <p class="legenda" data-i18n="proj.k">Projetos</p>
+        <h2 class="titulo" data-i18n="proj.t">Trabalhos selecionados.</h2>
+        <!-- Para publicar um projeto: troque a classe "project" por "project" + link, remova a tag "Em breve" e preencha título e descrição. -->
+        <div class="projects">
+          <article class="card project"><span class="tag" data-i18n="proj.soon">Em breve</span><div><h3 class="subtitulo" data-i18n="proj.name">Projeto</h3><p class="muted" data-i18n="proj.desc">Descrição curta, tecnologias e resultado.</p></div></article>
+          <article class="card project"><span class="tag" data-i18n="proj.soon">Em breve</span><div><h3 class="subtitulo" data-i18n="proj.name">Projeto</h3><p class="muted" data-i18n="proj.desc">Descrição curta, tecnologias e resultado.</p></div></article>
+          <article class="card project"><span class="tag" data-i18n="proj.soon">Em breve</span><div><h3 class="subtitulo" data-i18n="proj.name">Projeto</h3><p class="muted" data-i18n="proj.desc">Descrição curta, tecnologias e resultado.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="formacao" class="alt">
+      <div class="container grid-2">
+        <div>
+          <p class="legenda" data-i18n="edu.k">Formação</p>
+          <h2 class="titulo" data-i18n="edu.t">Estudos.</h2>
+          <div class="stack">
+            <article class="card">
+              <h3 class="subtitulo" data-i18n="edu.pg">Pós-graduação em Engenharia de Software</h3>
+              <p class="meta">UniAmérica Centro Universitário · 2026 – <span data-i18n="exp.now">Atual</span></p>
+              <p data-i18n="edu.pg.d">Em andamento, com conclusão prevista para julho de 2027.</p>
+            </article>
+            <article class="card">
+              <h3 class="subtitulo" data-i18n="edu.gr">Graduação em Design Digital</h3>
+              <p class="meta">Universidade Federal do Ceará (UFC) · 2019 – 2025</p>
+              <p data-i18n="edu.gr.d">Concluído.</p>
+            </article>
+          </div>
+        </div>
+        <div>
+          <p class="legenda" data-i18n="lang.k">Idiomas</p>
+          <h2 class="titulo" data-i18n="lang.t">Idiomas.</h2>
+          <ul class="lang-list">
+            <li><span data-i18n="lang.pt">Português</span><span class="muted" data-i18n="lang.native">nativo</span></li>
+            <li><span data-i18n="lang.en">Inglês</span><span class="muted" data-i18n="lang.adv">avançado</span></li>
+            <li><span data-i18n="lang.es">Espanhol</span><span class="muted" data-i18n="lang.basic">básico</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="competencias">
+      <div class="container">
+        <p class="legenda" data-i18n="sk.k">Competências</p>
+        <h2 class="titulo" data-i18n="sk.t">Competências técnicas.</h2>
+        <div class="skills-group">
+          <p class="legenda" data-i18n="sk.langs">Linguagens</p>
+          <div class="chips"><span class="chip">JavaScript</span><span class="chip">TypeScript</span><span class="chip">HTML/CSS</span><span class="chip">Python</span><span class="chip">Java</span></div>
+        </div>
+        <div class="skills-group">
+          <p class="legenda" data-i18n="sk.fw">Frameworks e bibliotecas</p>
+          <div class="chips"><span class="chip">React</span><span class="chip">React Native</span><span class="chip">Next.js</span><span class="chip">Vue</span><span class="chip">Angular</span><span class="chip">Node.js</span><span class="chip">Flutter</span><span class="chip">Tailwind CSS</span></div>
+        </div>
+        <div class="skills-group">
+          <p class="legenda" data-i18n="sk.tools">Ferramentas e práticas</p>
+          <div class="chips"><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">GitLab</span><span class="chip" data-i18n="sk.agile">Metodologias ágeis</span><span class="chip" data-i18n="sk.pm">Gerência de projetos</span><span class="chip" data-i18n="sk.design">Ferramentas de design</span></div>
+        </div>
+        <div class="skills-group">
+          <p class="legenda" data-i18n="sk.team">Trabalho em equipe</p>
+          <p class="muted" data-i18n="sk.team.d">Colaboração com times multidisciplinares: design, back-end, QA e marketing.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="contact">
+      <div class="container">
+        <p class="legenda" data-i18n="ct.k">Contato</p>
+        <h2 class="titulo" data-i18n="ct.t">Vamos conversar.</h2>
+        <p data-i18n="ct.p">Tem um projeto, uma vaga ou uma ideia? Me escreva.</p>
+        <a class="btn btn-carvao" href="mailto:nailyolivera@gmail.com">nailyolivera@gmail.com</a>      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container row">
+      <img src="assets/logo/naily-logo-branco.svg" alt="Naily">
+      <small>© <span id="year"></span> Naily de Oliveira Santos</small>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

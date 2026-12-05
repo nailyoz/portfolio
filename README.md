@@ -25,29 +25,7 @@ Este site reúne minha experiência, formação, competências e projetos.
 
 - **Identidade própria:** paleta Carvão e Lima, tipografia Poppins e logotipo próprios.
 - **Bilíngue:** português e inglês, com alternador na página.
-- **Responsivo e acessível:** layout para celular, tablet e desktop, foco visível e contraste conforme a marca.
-- **Leve:** HTML, CSS e JavaScript puros, sem build e sem dependências.
-
-## Tecnologias
-
-HTML5 · CSS3 · JavaScript · GitHub Pages
-
-## Estrutura
-
-```
-index.html      # conteúdo (português)
-css/style.css   # identidade visual e layout
-js/main.js      # alternador PT/EN e menu mobile
-assets/         # logotipos e ícones da marca
-```
-
-## Rodar localmente
-
-```powershell
-python -m http.server 8000
-```
-
-Abra http://localhost:8000.
+- **Responsivo e acessível:** layout para celular, tablet e desktop.
 
 ## Contato
 
@@ -56,4 +34,4 @@ Abra http://localhost:8000.
 
 ## Licença
 
-Código sob a licença do arquivo [LICENSE](LICENSE). A identidade visual (logotipo, símbolo e cores) é de Naily e não deve ser reutilizada sem autorização.
+A identidade visual (logotipo, símbolo e cores) é de Naily e não deve ser reutilizada sem autorização.

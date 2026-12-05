@@ -31,8 +31,7 @@
     "sk.tools": "Tools and practices", "sk.friction": "Error and friction analysis", "sk.alerts": "Alerts and monitoring", "sk.mobile": "Mobile analytics", "sk.behavior": "User behavior analysis", "sk.reports": "Reports and data analysis", "sk.agile": "Agile methods", "sk.pm": "Project management",
     "sk.design": "Design tools", "sk.team": "Teamwork",
     "sk.team.d": "Collaboration with multidisciplinary teams: design, back-end, QA and marketing.",
-    "ct.k": "Contact", "ct.t": "Let's talk.", "ct.p": "Have a project, a job or an idea? Write to me.",
-    "ct.hint": "Click to copy the email."
+    "ct.k": "Contact", "ct.t": "Let's talk.", "ct.p": "Have a project, a job or an idea? Write to me."
   };
 
   var nodes = document.querySelectorAll("[data-i18n]");

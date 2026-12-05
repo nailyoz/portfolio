@@ -201,8 +201,9 @@ section { padding: 88px 0; }
   .card, .chip, .lang-list li { transition: none; }
 }
 
-/* Dica e aviso de e-mail copiado */
-.contact .hint { margin: 14px 0 0; font-size: 13px; line-height: 20px; }
+/* Ícone de copiar e aviso de e-mail copiado */
+.copy-icon { margin-left: 10px; flex: none; }
+#copy-email { gap: 0; }
 .toast {
   position: fixed; left: 50%; bottom: 28px; z-index: 30; transform: translate(-50%, 16px);
   background: var(--carvao); color: var(--branco); border: 1px solid var(--lima);

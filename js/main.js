@@ -119,11 +119,13 @@
       ok ? resolve() : reject();
     });
   }
-  mail.addEventListener("click", function (e) {
-    e.preventDefault();
+  mail.addEventListener("click", function () {
+    var en = document.documentElement.lang === "en";
     copyText(mail.dataset.email).then(function () {
-      showToast(document.documentElement.lang === "en" ? "Email copied!" : "E-mail copiado!");
-    }, function () { window.location.href = mail.href; });
+      showToast(en ? "Email copied!" : "E-mail copiado!");
+    }, function () {
+      showToast(en ? "Could not copy the email." : "Não foi possível copiar o e-mail.");
+    });
   });
 
   document.getElementById("year").textContent = new Date().getFullYear();
